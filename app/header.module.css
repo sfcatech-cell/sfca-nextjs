@@ -1,0 +1,40 @@
+.header { position: sticky; top: 0; z-index: 5; background: white; box-shadow: 0 1px 0 rgb(7 26 56 / 7%); }
+.inner { height: var(--header); display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+.logo { width: 164px; max-width: 36vw; height: auto; }
+.skip { position: fixed; top: -100px; padding: 10px 15px; background: var(--navy); color: white; }
+.skip:focus { top: 10px; z-index: 3; }
+.navigation { display: flex; align-items: center; gap: clamp(12px, 3vw - 20px, 30px); }
+.item { position: relative; display: flex; align-items: center; color: var(--navy); font-size: clamp(13px, 1.04vw, 15px); font-weight: 470; white-space: nowrap; }
+.item > a { position: relative; padding: 11px 0; }
+.item > a[aria-current]::after { content: ""; position: absolute; height: 3px; border-radius: 2px; inset: auto 0 2px; background: var(--green); }
+.item a:hover, .item a[aria-current] { color: var(--blue); }
+.item button { padding: 13px 5px; margin-right: -5px; }
+.item button[aria-expanded="true"] svg { transform: rotate(180deg); }
+.dropdown { position: absolute; top: 100%; left: -22px; width: 260px; background: white; border: 1px solid var(--line); padding: 8px; box-shadow: var(--shadow); border-radius: 12px; }
+.dropdown a { display: block; padding: 11px 13px; border-radius: 7px; }
+.dropdown a:hover { background: var(--soft); }
+.cta { font-size: 14px; min-height: 44px; padding: 0 20px; gap: 12px; white-space: nowrap; }
+.toggle { display: none; }
+@media (max-width: 1240px) {
+  .logo { width: 144px; }
+  .inner { gap: 14px; }
+  .cta { padding-inline: 15px; font-size: 13px; }
+}
+@media (max-width: 1070px) {
+  .navigation { position: absolute; display: none; top: var(--header); left: 0; right: 0; overflow-y: auto; max-height: calc(100dvh - var(--header)); background: white; padding: 6px var(--gutter) 23px; box-shadow: 0 12px 24px rgb(10 28 50 / 12%); }
+  .open { display: block; }
+  .item { flex-wrap: wrap; border-top: 1px solid var(--line); font-size: 15px; }
+  .item > a { flex: 1; padding-block: 13px; }
+  .item > a[aria-current]::after { display: none; }
+  .item button { padding: 15px; }
+  .dropdown { width: 100%; position: static; border: 0; box-shadow: none; padding: 0 0 10px; font-size: 14px; }
+  .cta { margin-left: auto; }
+  .toggle { display: grid; place-items: center; width: 34px; height: 44px; }
+}
+@media (max-width: 550px) {
+  .inner { gap: 9px; }
+  .cta { min-height: 40px; padding-inline: 13px; font-size: 12px; gap: 7px; }
+}
+@media (max-width: 365px) {
+  .cta svg { display: none; }
+}

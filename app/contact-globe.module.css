@@ -1,0 +1,39 @@
+.globe {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: min(165%, 950px);
+  left: 55%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  overflow: visible;
+  mask-image: radial-gradient(ellipse 52% 38% at 30% 49%, #0001 25%, #0003 57%, #000 92%);
+}
+.trace {
+  stroke-dasharray: .14 1.1;
+  filter: drop-shadow(0 0 5px #85f8c0);
+  opacity: 0;
+}
+.ring { transform-box: fill-box; transform-origin: center; opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay { display: none; }
+}
+
+/* Leave the brightest parts of the routes in the space beside the address. */
+@media (min-width: 861px) and (max-width: 1300px) {
+  .globe {
+    mask-image: radial-gradient(ellipse 45% 62% at 32% 38%, #0001 30%, #0003 65%, #000 98%);
+  }
+}
+@media (max-width: 860px) {
+  .globe { width: min(151%, 740px); left: 60%; }
+}
+@media (max-width: 660px) {
+  .globe {
+    width: min(166%, 670px);
+    left: 48%;
+    top: 54%;
+    mask-image: radial-gradient(ellipse 42% 65% at 35% 38%, #0001 25%, #0003 60%, #000c 100%);
+  }
+}

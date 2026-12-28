@@ -1,0 +1,30 @@
+{
+  "name": "springforth-capital-advisors",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "serve out -l 3005",
+    "event:photo": "node scripts/import-event.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/manrope": "5.3.2",
+    "lucide-react": "1.96.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "serve": "^14.2.4",
+    "sharp": "^0.34.5",
+    "typescript": "^5.9.3",
+    "vitest": "5.1.2"
+  }
+}
