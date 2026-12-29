@@ -40,7 +40,7 @@ export default function Contact() {
           </address>
           <div className={styles.locations}>
             <h3>Our presence</h3>
-            <p>Hyderabad · Bengaluru · Mumbai</p>
+            <p>Hyderabad · Mumbai</p>
             <p>Singapore · USA</p>
           </div>
         </div>

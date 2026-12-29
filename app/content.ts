@@ -103,7 +103,7 @@ export const growthSteps = [
 export const facts = [
   { icon: "calendar", value: "2011", label: "Year founded" },
   { icon: "handshake", value: "50", suffix: "+", label: "Completed transactions" },
-  { icon: "coins", value: "$500M", suffix: "+", label: "Total transaction value" },
+  { icon: "coins", value: "$450M", suffix: "+", label: "Total transaction value" },
   { icon: "globe", value: "3", label: "Countries served" },
 ];
 
@@ -163,9 +163,9 @@ export const team: Person[] = [
   { id: "rithwik", name: "Rithwik Ravipati", role: "Senior Analyst", linkedin: "rithwik-ravipati-64a6491b3" },
   { id: "kiran-kashyap", name: "Kiran Kashyap", role: "Analyst", linkedin: "kiran-kashyap-sai" },
   { id: "rishika", name: "Rishika Kaleru", role: "IB Operations", linkedin: "rishika-kaleru-745214334" },
-  { id: "harshita", name: "Harshita Sharma", role: "Junior Analyst" },
+  { id: "harshita", name: "Harshita Sharma", role: "Junior Analyst", linkedin: "harshita-kumari-3130221b2" },
   { id: "srujan", name: "Srujan Vaddiraju", role: "Junior Analyst", linkedin: "srujan-vaddiraju" },
-  { id: "kruthi", name: "Kruthi Kura", role: "Junior Analyst" },
+  { id: "kruthi", name: "Kruthi Kura", role: "Junior Analyst", linkedin: "kruthi-kv" },
   { id: "bharat", name: "Bharat Kumar", role: "IT Support", linkedin: "bharathkumar-parunandula-23021bb1" },
   { id: "kiran-matta", name: "Kiran Matta", role: "IT Support", linkedin: "kiranmatta455" },
 ];
