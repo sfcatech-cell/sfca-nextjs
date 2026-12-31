@@ -89,7 +89,8 @@
   .cell:nth-child(-n + 3) { transform-origin: top; clip-path: polygon(0 0, 100% 0, 75% 100%, 25% 100%); }
   .cell:nth-child(n + 16) { transform-origin: bottom; clip-path: polygon(25% 0, 75% 0, 100% 100%, 0 100%); }
   .cell:nth-child(5n + 3) img { width: 79%; }
-  .cell:nth-child(4) img, .cell:nth-child(10) img { height: 125%; }
+  .cell:nth-child(4) img { height: 125%; }
+  .cell:nth-child(7) img { object-position: center 35%; }
   .cell:nth-child(8) img { height: 123%; object-position: 8% 50%; }
   .cell:nth-child(11) img { height: 128%; }
   .cell:nth-child(15) img { height: 116%; }
@@ -111,7 +112,7 @@
 .controls span { min-width: 52px; text-align: center; font-variant-numeric: tabular-nums; }
 
 @media (max-width: 700px) {
-  /* Stack the quote above the original twelve photos on mobile. */
+  /* Stack the quote above the twelve featured photos on mobile. */
   .layout { height: auto; aspect-ratio: 100 / 187; }
   .quote {
     inset: 0 0 auto;
@@ -147,10 +148,10 @@
   .cell[data-mobile-slot="1"] { clip-path: polygon(0 0, 100% 50%, 0 100%); }
   .cell[data-mobile-slot="10"] { clip-path: polygon(100% 0, 100% 100%, 0 50%); }
   .cell[data-mobile-slot="1"] img { object-position: 96% 50%; }
-  .cell[data-mobile-slot="2"] img { object-position: 29% 50%; }
-  .cell[data-mobile-slot="6"] img { object-position: 98% 50%; }
+  .cell[data-mobile-slot="2"] img { object-position: 50% 35%; }
+  .cell[data-mobile-slot="6"] img { object-position: 55% 50%; }
   .cell[data-mobile-slot="7"] img { object-position: 43% 50%; }
   .cell[data-mobile-slot="10"] img { object-position: 0 50%; }
-  .cell[data-mobile-slot="11"] img { object-position: 41% 50%; }
+  .cell[data-mobile-slot="11"] img { object-position: 12% 50%; }
   .cell[data-mobile-slot="3"] img, .cell[data-mobile-slot="7"] img, .cell[data-mobile-slot="12"] img { height: 79%; }
 }

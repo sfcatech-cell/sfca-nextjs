@@ -1,5 +1,6 @@
-.hero { position: relative; isolation: isolate; background: var(--navy); color: white; }
-.skyline { z-index: -2; object-fit: cover; object-position: center 23%; }
+.hero { position: relative; isolation: isolate; overflow: clip; background: var(--navy); color: white; }
+/* Crop the dark strip along the top of skyline.webp. */
+.skyline { z-index: -2; object-fit: cover; object-position: center 23%; scale: 1.02; }
 .hero::before {
   content: "";
   position: absolute;
@@ -15,7 +16,7 @@
 .summary { max-width: 530px; color: #e0e8f5; font-size: clamp(16px,1.25vw,18px); line-height: 1.55; margin-top: 22px; text-wrap: pretty; }
 .actions { display: flex; align-items: center; gap: 16px; margin-top: 30px; }
 .actions a:first-child { gap: 19px; }
-.sectors { margin-top: clamp(46px,4.45vw,80px); }
+.sectors { margin-top: clamp(30px,3vw,48px); }
 .tools { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
 .tools h2 { color: #ccd9eb; }
 .rule { flex: 1; height: 1px; background: #ffffff3d; margin-inline: 11px 8px; }
@@ -100,7 +101,6 @@
   .summary { font-size: 15px; max-width: 350px; margin-top: 18px; text-wrap: balance; }
   .actions { margin-top: 25px; gap: 10px; }
   .actions a:first-child { gap: 11px; }
-  .sectors { margin-top: 46px; }
   .sector { padding: 15px 3px 13px; gap: 9px; font-size: 12px; }
   .tools { gap: 9px; margin-bottom: 12px; }
   .tools button { width: 36px; height: 36px; }

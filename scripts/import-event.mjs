@@ -2,8 +2,8 @@ import { copyFile, mkdir, stat } from "node:fs/promises";
 import sharp from "sharp";
 
 const [slot, source] = process.argv.slice(2);
-if (!/^([1-9]|1[0-8])$/.test(slot) || !source) {
-  throw new Error('Usage: npm run event:photo -- <1-18> "path/to/photo.jpg"');
+if (!/^([1-9]|1[0-9]|2[0-3])$/.test(slot) || !source) {
+  throw new Error('Usage: npm run event:photo -- <1-23> "path/to/photo.jpg"');
 }
 
 // Only the browser applies the hexagon mask. Keep the complete frame for the viewer.

@@ -1,8 +1,8 @@
 # Selected Transactions
 
-The company list, order, sectors and transaction categories come from the [Selected Transactions section on Springforth’s website](https://springforthcap.com/#transactions). The eleven logos use the supplied company artwork. The corporate profile’s deal and mandate pages remain excluded.
+The eleven companies and sectors come from [Springforth’s website](https://springforthcap.com/#transactions). The supplied transaction cards establish the order and advisory roles for Sun Pharma, Euroteck, Trackon, Gold Plus, Denty’s, Varthana and Motherhood. Counterparties appear only in the descriptions.
 
-The public list supplies no transaction type for Euroteck, Gold Plus, Sun Pharma or Andromeda. Those entries have a null transaction value. The page displays a sector and a company description for each. Descriptions cover the businesses. Terms, amounts and counterparties are outside the scope of these summaries.
+Vivimed Labs, OSR Infra and GATI retain the published advisory categories. Neither source specifies a mandate for Andromeda, so its entry describes the business only.
 
 ## Company sources
 

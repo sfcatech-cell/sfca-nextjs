@@ -54,6 +54,10 @@ export default function Contact() {
             {services.map(({name}) => <option key={name}>{name}</option>)}
           </select></label>
           <label>How can we help?<textarea rows={3} name="message" maxLength={750} /></label>
+          <label className={styles.agreement}>
+            <input type="checkbox" name="agreement" required />
+            <span>I agree to the terms &amp; conditions of service.</span>
+          </label>
           <button type="submit" className="button">Prepare email <ArrowUpRight size={17}/></button>
           <p aria-live="polite">{prepared ? <>Send the draft in your email app. If it didn’t open, write to <a href={`mailto:${firm.email}`}>{firm.email}</a>.</> : "Opens your email app so you can review and send your request."}</p>
         </form>

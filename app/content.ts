@@ -120,7 +120,7 @@ export const strengths = [
   },
   {
     icon: "research",
-    title: "Research across nine sectors",
+    title: "Research across various sectors",
     description: "We combine sector research with AI-assisted analysis of investors and alternative investment funds to identify likely partners for each business.",
   },
   {
@@ -146,20 +146,20 @@ export type Person = {
 export const leadership: Person[] = [
   { id: "richard", name: "Richard B Saldanha", role: "Chairman", prior: "Blackstone · Unilever", linkedin: "richard-b-saldanha-550b2a2" },
   { id: "kalyan", name: "Kalyan V Sivalenka, CFA", role: "Founder & MD", prior: "Citibank · Kotak", linkedin: "kalyansivalenka" },
-  { id: "maheen", name: "M. Maheen Kannu", role: "Director", prior: "Gati", linkedin: "maheenkannu" },
-  { id: "pradeep", name: "Pradeep Dhobale", role: "Director", prior: "FICCI · ITC", linkedin: "pradeep-dhobale-b840b112" },
-  { id: "samir", name: "Samir Bhandari", role: "Advisory Partner", prior: "Nomura · J.P. Morgan" },
   { id: "pranav", name: "Pranav Joshi", role: "Advisory Partner", prior: "Citibank · Kotak" },
+  { id: "samir", name: "Samir Bhandari", role: "Advisory Partner", prior: "Nomura · J.P. Morgan" },
+  { id: "pradeep", name: "Pradeep Dhobale", role: "Director", prior: "FICCI · ITC", linkedin: "pradeep-dhobale-b840b112" },
+  { id: "maheen", name: "M. Maheen Kannu", role: "Director", prior: "Gati", linkedin: "maheenkannu" },
   { id: "vikash", name: "Vikash Kumar", role: "Advisory Partner", prior: "SBI Caps · Deloitte", linkedin: "vikash-in" },
+  { id: "manish", name: "Manish Jain, CFA", role: "Advisory Partner", prior: "Citibank · Fidelity", linkedin: "manish-jain-cfa-2569a91" },
   { id: "charan", name: "Charan Damaraju", role: "Partner, Client Relations", prior: "HDFC Bank", linkedin: "charansrihari" },
   { id: "dinesh", name: "Dinesh Thakur", role: "Partner, Client Relations", prior: "HDFC Bank · Kotak", linkedin: "dinesh-thakur18" },
-  { id: "manish", name: "Manish Jain, CFA", role: "Advisory Partner", prior: "Citibank · Fidelity", linkedin: "manish-jain-cfa-2569a91" },
   { id: "suresh", name: "Suresh Dundigalla", role: "Advisory Partner", prior: "ABN AMRO · ICICI Bank", linkedin: "dundigalla-suresh-b1509a9b" },
   { id: "joshua", name: "Dr. Joshua Kumar", role: "Advisory Partner", prior: "Knight Frank", linkedin: "dr-joshua-kumar-51047636" },
 ];
 
 export const team: Person[] = [
-  { id: "dipeesha", name: "Dipeesha Pal", role: "Senior Associate", linkedin: "dipeesha-pal-81b120193" },
+  { id: "dipeesha", name: "Dipeesha Pal", role: "Associate", linkedin: "dipeesha-pal-81b120193" },
   { id: "rithwik", name: "Rithwik Ravipati", role: "Senior Analyst", linkedin: "rithwik-ravipati-64a6491b3" },
   { id: "kiran-kashyap", name: "Kiran Kashyap", role: "Analyst", linkedin: "kiran-kashyap-sai" },
   { id: "rishika", name: "Rishika Kaleru", role: "IB Operations", linkedin: "rishika-kaleru-745214334" },

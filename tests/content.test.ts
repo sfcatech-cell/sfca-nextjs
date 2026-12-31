@@ -25,8 +25,12 @@ describe("Public site content", () => {
       expect(existsSync(`public/transactions/logos/${id}.webp`)).toBe(true);
       expect(existsSync(`public/transactions/${id}.webp`)).toBe(true);
     }
+    expect(transactions.slice(0, 3).map(item => item.id)).toEqual(["sun-pharma", "euroteck", "trackon"]);
+    for (const item of transactions) {
+      if (item.transaction) expect(item.description).toContain("Springforth");
+    }
     expect(transactions.filter(item => !item.transaction).map(item => item.id))
-      .toEqual(["euroteck", "gold-plus", "sun-pharma", "andromeda"]);
+      .toEqual(["andromeda"]);
   });
 
   it("has a dedicated illustration for each firm statistic and strength", () => {
@@ -40,9 +44,9 @@ describe("Public site content", () => {
     for (const {id} of sectors) expect(existsSync(`public/sectors/${id}.webp`)).toBe(true);
   });
 
-  it("includes all eighteen event thumbnails and full photos", () => {
+  it("includes all 23 event thumbnails and full photos", () => {
     expect(navigation).toContainEqual(["events", "Events"]);
-    for (let slot = 1; slot <= 18; slot++) {
+    for (let slot = 1; slot <= 23; slot++) {
       expect(existsSync(`public/events/${slot}-small.webp`)).toBe(true);
       expect(existsSync(`public/events/${slot}.webp`)).toBe(true);
     }
