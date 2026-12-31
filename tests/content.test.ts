@@ -52,13 +52,12 @@ describe("Public site content", () => {
     }
   });
 
-  it("pairs every growth step with an illustration and a mobile label", () => {
-    expect(growthSteps.map(step => step.id)).toEqual([
-      "capital", "opportunities", "structure", "execution", "growth",
+  it("describes the six capital advisory stages in order", () => {
+    expect(growthSteps.map(step => step.label)).toEqual([
+      "Align", "Evaluate", "Structure", "Engage", "Execute", "Create value",
     ]);
     for (const step of growthSteps) {
-      expect(existsSync(`public/growth/${step.id}.webp`)).toBe(true);
-      expect(step.compact).toHaveLength(2);
+      expect(existsSync(`public/growth/${step.icon}.webp`)).toBe(true);
       expect(step.detail.length).toBeGreaterThan(0);
     }
   });

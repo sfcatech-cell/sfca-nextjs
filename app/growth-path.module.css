@@ -1,107 +1,79 @@
 .figure {
-  min-width: 0;
   container-type: inline-size;
+  min-width: 0;
   color: var(--navy);
 }
-.chart {
-  position: relative;
-  height: clamp(272px, 56cqw, 368px);
-}
+.chart { position: relative; height: clamp(220px, 56cqw, 350px); }
 .heading {
   position: absolute;
-  top: 5%;
-  left: 0;
+  top: 0;
+  font-size: clamp(19px, 4.6cqw, 29px);
   font-weight: var(--heading-weight);
-  font-size: clamp(22px, 5.1cqw, 31px);
-  line-height: 1.12;
+  line-height: 1.14;
 }
 .curve {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  pointer-events: none;
-  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 7%, black 93%, transparent);
 }
-.steps { list-style: none; padding: 0; margin: 0; }
-.steps li {
-  position: absolute;
-  width: 20%;
-  transform: translate(-50%, -100%);
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: 100%;
+  align-items: end;
+  height: 100%;
 }
+.steps li { position: relative; min-width: 0; }
 .steps button {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: end;
+  display: grid;
+  justify-items: center;
   width: 100%;
-  border-radius: 10px;
-  font: 480 clamp(12px, 2.25cqw, 14px)/1.24 var(--font-body);
-  letter-spacing: -.025em;
-  padding-bottom: clamp(18px, 3.8cqw, 25px);
+  padding-bottom: 18px;
+  border-radius: 8px;
+  font: 530 clamp(12px, 2.3cqw, 14px)/1.2 var(--font-body);
 }
-.steps img {
-  width: 72%;
-  height: clamp(42px, 10.2cqw, 70px);
-  object-fit: contain;
-  margin-bottom: 9px;
-  filter: drop-shadow(0 5px 3px #001a3820);
-}
-.steps button:hover, .steps button[aria-pressed="true"] { color: #126151; }
-.steps button:hover .label, .steps button:hover .compact { text-decoration: underline; text-underline-offset: 3px; }
-.compact { display: none; }
-.point {
+.steps button::after {
+  content: "";
   position: absolute;
-  bottom: -5px;
-  width: 10px;
-  height: 10px;
+  bottom: -6px; left: calc(50% - 6px);
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  border: 2px solid #21956f;
   background: white;
+  border: 2px solid #197961;
 }
-.steps button:is(:hover, [aria-pressed="true"]) .point {
-  background: #157d60;
+.steps button:is(:hover, [aria-pressed="true"]) { color: #17655a; }
+.steps button:is(:hover, [aria-pressed="true"])::after {
+  background: #197961;
   border-color: white;
-  box-shadow: 0 0 0 2px #229571, 0 0 0 7px #22957122;
+  box-shadow: 0 0 0 2px #197961, 0 0 0 6px #19796120;
+}
+.icon {
+  width: clamp(34px, 9cqw, 54px);
+  height: auto;
+  margin-bottom: 9px;
+  filter: drop-shadow(0 3px 2px #071a381a);
 }
 .caption {
-  padding-top: 10px;
-  min-height: calc(2lh + 10px);
-  font-size: clamp(14px, 2.7cqw, 16px);
-  line-height: 1.6;
-  color: #42536a;
+  margin-top: 16px;
+  min-height: 2lh;
   text-align: center;
   text-wrap: balance;
+  font-size: clamp(14px, 2.7cqw, 16px);
+  color: #42536a;
 }
-@container (max-width: 475px) {
-  .label { display: none; }
-  .compact { display: block; }
-  .steps button { font-size: clamp(11px, 3.4cqw, 13px); }
-  .steps img { height: min(13cqw, 54px); width: 78%; }
-  .caption { min-height: calc(3lh + 10px); }
+.caption strong { display: none; }
+@container (max-width: 420px) {
+  .steps span { display: none; }
+  .caption strong { display: block; color: var(--navy); }
+  .caption { min-height: 4lh; }
 }
-@container (max-width: 340px) {
-  .caption { min-height: calc(4lh + 10px); }
-}
-@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
-  .curve { animation: draw var(--duration) linear both; }
-  .steps li { animation: reveal 460ms cubic-bezier(.2,.85,.28,1) var(--delay) both; }
-  .steps img { transition: transform .2s ease; }
-  .steps button:is(:hover, :focus-visible, [aria-pressed="true"]) img { transform: translateY(-4px) scale(1.05); }
-  .caption p { animation: read 260ms ease-out both; }
-  .curve, .steps li, .caption p { animation-play-state: var(--motion); }
-  /* Keep keyboard focus visible without restarting the reveal on blur. */
-  .steps li:focus-within { --initial-opacity: 1; }
-}
-@keyframes draw {
-  from { clip-path: inset(0 100% 0 0); }
-  to { clip-path: inset(0); }
-}
-@keyframes reveal {
-  from { opacity: var(--initial-opacity, 0); pointer-events: none; transform: translate(-50%, calc(-100% + 10px)); }
-  to { opacity: 1; pointer-events: auto; transform: translate(-50%, -100%); }
-}
-@keyframes read {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: no-preference) {
+  .icon { transition: transform .2s ease; }
+  .steps button:is(:hover, :focus-visible, [aria-pressed="true"]) .icon { transform: translateY(-4px); }
 }

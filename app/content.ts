@@ -68,36 +68,12 @@ export const sectors = [
 ] as const;
 
 export const growthSteps = [
-  {
-    id: "capital",
-    label: ["Assess", "capital needs"],
-    compact: ["Capital", "needs"],
-    detail: "We review cash flow and investment plans to work out how much capital you need and when.",
-  },
-  {
-    id: "opportunities",
-    label: ["Evaluate", "growth options"],
-    compact: ["Growth", "options"],
-    detail: "We compare new markets, capacity expansion and acquisitions against your goals and budget.",
-  },
-  {
-    id: "structure",
-    label: ["Build a", "tailored plan"],
-    compact: ["Tailored", "plan"],
-    detail: "We design a mix of equity, debt or strategic partnerships that fits your cash flow and ownership goals.",
-  },
-  {
-    id: "execution",
-    label: ["Execute", "the plan"],
-    compact: ["Execute", "the plan"],
-    detail: "We approach investors and lenders, negotiate terms and coordinate due diligence through closing.",
-  },
-  {
-    id: "growth",
-    label: ["Grow the", "business"],
-    compact: ["Business", "growth"],
-    detail: "Your team can put the funding to work by opening a new location, adding capacity or integrating an acquisition.",
-  },
+  { label: "Align", icon: "align", detail: "Define your business goals and how much capital you need." },
+  { label: "Evaluate", icon: "evaluate", detail: "Assess readiness, valuation and market conditions." },
+  { label: "Structure", icon: "structure-advisory", detail: "Choose the right mix of equity and debt and set terms." },
+  { label: "Engage", icon: "engage", detail: "Connect with investors and lenders who share your goals." },
+  { label: "Execute", icon: "execute", detail: "Negotiate terms and manage due diligence through closing." },
+  { label: "Create value", icon: "create-value", detail: "Put capital to work on expansion or acquisitions." },
 ] as const;
 
 export const facts = [
